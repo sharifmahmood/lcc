@@ -1,0 +1,18 @@
+If /Users/smahmood1/Desktop/LCC_Paper is already a git repo
+
+	cd /Users/smahmood1/Desktop/LCC_Paper
+	git status
+	git add .
+	git commit -m "Add LCC figure generation script and plots"
+	git push origin main
+
+If it is not a git repo yet
+
+	cd /Users/smahmood1/Desktop/LCC_Paper
+	git init
+	git remote add origin https://github.com/sharifmahmood/lcc.git
+	git branch -M main
+	git add .
+	git commit -m "Initial commit: LCC code and figures"
+	git push -u origin main
+
